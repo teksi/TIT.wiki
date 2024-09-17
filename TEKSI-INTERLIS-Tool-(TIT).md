@@ -28,21 +28,21 @@ the configuration and architecture should be extended so it can be used for all 
 
 
 ### GUI
-* The TIT plugin GUI is defined in `plugin/tit/interlis/gui`: It creates the buttons for INTERLIS Import and Export
-* The INTERLIS Import / Export GUI is defined in `plugin/tit/interlis/gui`: 
+* The TIT plugin GUI is defined in `plugin/teksi_interlis_tool/interlis/gui`: It creates the buttons for INTERLIS Import and Export
+* The INTERLIS Import / Export GUI is defined in `plugin/teksi_interlis_tool/interlis/gui`: 
   Export: It allows to select on export the model wanted and to choose if labels are exported and which is the rotation of the labels and to choose a path to save the xtf and select where logs are stored.
   Import: It allows to select the xtf file to import.
 
 
 ### Matching scripts
 The matching scripts are structured as follows:
-https://github.com/teksi/tit/tree/main/plugin/tit/interlis
+https://github.com/teksi/tit/tree/main/plugin/teksi_interlis_tool/interlis
 
-* Configuration (`plugin/tit/interlis/config.py`)
+* Configuration (`plugin/teksi_interlis_tool/interlis/config.py`)
 Contains all configuration likes base directiory, ilivalidator version, model and topic name and schema prefix names
 
-* Import Export Process Definition (`plugin/tit/interlis/interlis_importer_exporter.py`)
-* Model Matchings (`plugin/tit/interlis/interlis_model_mapping`):
+* Import Export Process Definition (`plugin/teksi_interlis_tool/interlis/interlis_importer_exporter.py`)
+* Model Matchings (`plugin/teksi_interlis_tool/interlis/interlis_model_mapping`):
   - For each model a mapping file is created: model_base.py, model_interlis_sia405_abwasser.py, model_interlis_dss.py, model_interlis_vsa_kek.py
   - For each module a schema definition is created: e.g. twww: model_tww.py (schema) and model_tww_od.py (classes)
   - For export a matching order is defined in `interlis_exporter_to_intermediate_schema.py`
