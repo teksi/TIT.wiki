@@ -46,4 +46,14 @@ Contains all configuration likes base directiory, ilivalidator version, model an
   - For export a matching order is defined in `interlis_exporter_to_intermediate_schema.py`
   - For import a matching order is defined in `interlis_importer_to_intermediate_schema.py`
 
+# to do specify specific steps for adaption of TWW INTERLIS Import / Export to TIT INTERLIS Import / Export
 
+## General
+* Parameter and filter to select module to export from / import to
+* This influences also the schema prefix of the classes
+
+## Import
+* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme
+
+## Export
+* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme
