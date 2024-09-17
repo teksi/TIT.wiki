@@ -26,17 +26,21 @@ the configuration and architecture should be extended so it can be used for all 
 ![tit_interlis_import_export](https://github.com/user-attachments/assets/2c663623-16ba-4811-8df7-b0147851135f)
 
 ### GUI
-* The TIT plugin GUI is defined in plugin/teksi_wastewater/interlis/gui
-* The INTERLIS Import / Export GUI is defined in plugin/teksi_wastewater/interlis/gui
+* The TIT plugin GUI is defined in `plugin/tit/interlis/gui`
+* The INTERLIS Import / Export GUI is defined in `plugin/tit/interlis/gui`
 
 
 ### Matching scripts
 The matching scripts are structured as follows:
 https://github.com/teksi/tit/tree/main/plugin/tit/interlis
 
-* Configuration (plugin/tit/interlis/config.py)
+* Configuration (`plugin/tit/interlis/config.py`)
 Contains all configuration likes base directiory, ilivalidator version, model and topic name and schema prefix names
 
-* Import Export Process Definition (plugin/tit/interlis\interlis_importer_exporter.py)
-
+* Import Export Process Definition (`plugin/tit/interlis/interlis_importer_exporter.py`)
+* Model Matchings (`plugin/tit/interlis/interlis_model_mapping`):
+  - For each model a mapping file is created: model_base.py, model_interlis_sia405_abwasser.py, model_interlis_dss.py, model_interlis_vsa_kek.py
+  - For each module a schema definition is created: e.g. twww: model_tww.py (schema) and model_tww_od.py (classes)
+  - For export a matching order is defined in interlis_exporter_to_intermediate_schema.py
+  - For import a matching order is defined in interlis_importer_to_intermediate_schema.py
 
