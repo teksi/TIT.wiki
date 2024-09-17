@@ -25,3 +25,18 @@ the configuration and architecture should be extended so it can be used for all 
 
 ![tit_interlis_import_export](https://github.com/user-attachments/assets/2c663623-16ba-4811-8df7-b0147851135f)
 
+### GUI
+* The TIT plugin GUI is defined in plugin/teksi_wastewater/interlis/gui
+* The INTERLIS Import / Export GUI is defined in plugin/teksi_wastewater/interlis/gui
+
+
+### Matching scripts
+The matching scripts are structured as follows:
+https://github.com/teksi/tit/tree/main/plugin/tit/interlis
+
+* Configuration (plugin/tit/interlis/config.py)
+Contains all configuration likes base directiory, ilivalidator version, model and topic name and schema prefix names
+
+* Import Export Process Definition (plugin/tit/interlis\interlis_importer_exporter.py)
+
+
