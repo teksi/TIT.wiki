@@ -26,8 +26,10 @@ the configuration and architecture should be extended so it can be used for all 
 ![tit_interlis_import_export](https://github.com/user-attachments/assets/2c663623-16ba-4811-8df7-b0147851135f)
 
 ### GUI
-* The TIT plugin GUI is defined in `plugin/tit/interlis/gui`
-* The INTERLIS Import / Export GUI is defined in `plugin/tit/interlis/gui`
+* The TIT plugin GUI is defined in `plugin/tit/interlis/gui`: It creates the buttons for INTERLIS Import and Export
+* The INTERLIS Import / Export GUI is defined in `plugin/tit/interlis/gui`: 
+  Export: It allows to select on export the model wanted and to choose if labels are exported and which is the rotation of the labels and to choose a path to save the xtf and select where logs are stored.
+  Import: It allows to select the xtf file to import.
 
 
 ### Matching scripts
@@ -41,6 +43,7 @@ Contains all configuration likes base directiory, ilivalidator version, model an
 * Model Matchings (`plugin/tit/interlis/interlis_model_mapping`):
   - For each model a mapping file is created: model_base.py, model_interlis_sia405_abwasser.py, model_interlis_dss.py, model_interlis_vsa_kek.py
   - For each module a schema definition is created: e.g. twww: model_tww.py (schema) and model_tww_od.py (classes)
-  - For export a matching order is defined in interlis_exporter_to_intermediate_schema.py
-  - For import a matching order is defined in interlis_importer_to_intermediate_schema.py
+  - For export a matching order is defined in `interlis_exporter_to_intermediate_schema.py`
+  - For import a matching order is defined in `interlis_importer_to_intermediate_schema.py`
+
 
