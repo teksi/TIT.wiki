@@ -70,3 +70,5 @@ Contains all configuration likes base directiory, ilivalidator version, model an
 
 
 For specific tasks and agile development for first, second, third version see https://github.com/teksi/TIT/milestones
+
+Project Manager: Timothee Produit 
