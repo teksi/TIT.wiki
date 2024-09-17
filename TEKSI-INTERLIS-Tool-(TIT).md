@@ -48,18 +48,25 @@ Contains all configuration likes base directiory, ilivalidator version, model an
   - For export a matching order is defined in `interlis_exporter_to_intermediate_schema.py`
   - For import a matching order is defined in `interlis_importer_to_intermediate_schema.py`
 
-# Specific steps for adaption of TWW INTERLIS Import / Export to TIT INTERLIS Import / Export
+## Specific steps for adaption of TWW INTERLIS Import / Export to TIT INTERLIS Import / Export
 
-## General
+# General
 * Make a first version of TIT that does exactly the same as the current TWW INTERLIS Import / Export: https://github.com/teksi/TIT/issues/3
-* Parameter and filter to select module to export from / import to
-* This influences also the schema prefix of the classes
+* Make a second version that allows to import Schutzrohr and Fernwirkkabel data into TWW, TDH, qwat(TDW) module and any other further module to come
+  - Parameter and filter to select module to export from / import to
+  - This influences also the schema prefix of the classes
+  - etc.
 
-## Import
-* New mapping for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme
+# Import
+* New mapping for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided)
 * Add option to choose into which module data for Fernwirkkabel and Schutzrohr will be imported 
 
-## Export
-* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme
+# Export
+* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided)
+
+# User friendlyness
+* Automatic detection of new model versions
+* Automatic detection and installation of dependencies https://github.com/teksi/TIT/issues/1
+
 
 For specific tasks and agile development for first, second, third version see https://github.com/teksi/TIT/milestones
