@@ -1,5 +1,4 @@
-# TEKSI INTERLIS Tool (TIT)
-Import and export of INTERLIS files
+_Import and export of INTERLIS files_
 
 TIT allows to import and export data with the INTERLIS format from the various TEKSI modules. It secures that data collected and maintained in all TEKSI modules can be imported and exported to the standard INTERLIS modeles of the respective technical association such as SIA, VSA, SVGW and Thermische Netze Schweiz.
 
@@ -17,13 +16,16 @@ This includes
 * Translation Englisch – German (Classes / Attributes)
 * Conversion of value list to / from numeric values (Integer)
 * Restructuring of data from relational to object oriented modelling
+* Validating data before import or after export with [ilivalidator](https://github.com/claeis/ilivalidator)
 
 Based on the conception from TWW INTERLIS Import / Export
-![tww_interlis_import_export](https://github.com/user-attachments/assets/06601ba4-dbdd-44dd-9059-b145e041f0b7)
+![tww_interlis_import_export](https://github.com/user-attachments/assets/6592a47b-a5f1-491f-9dd9-42172dbcb403)
+
 
 the configuration and architecture should be extended so it can be used for all TEKSI modules and supported models
+![tit_interlis_import_export](https://github.com/user-attachments/assets/c63ac02e-089a-4687-835f-f603cd6d6d05)
 
-![tit_interlis_import_export](https://github.com/user-attachments/assets/2c663623-16ba-4811-8df7-b0147851135f)
+
 
 ### GUI
 * The TIT plugin GUI is defined in `plugin/tit/interlis/gui`: It creates the buttons for INTERLIS Import and Export
