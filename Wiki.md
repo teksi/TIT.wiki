@@ -9,4 +9,19 @@ TIT should work similar to the TEKSI Wastewater module INTERLIS Import / Export 
 https://teksi.github.io/wastewater/admin-guide/interlis-io/index.html#
 
 ## Concept and architecture
+TIT builds up on the use of ModelBaker that allows to create a postgres (intermediary) schema from a (German) INTERLIS model file (ili).
+ModelBaker is using of ili2pg tools from Eisenhut Informatik to generate an import or export schema with the wanted INTERLIS data model (e.g. VSA-DSS / SIA405 Abwasser, VSA-KEK, etc.) 
+
+Schema to schema transfer with a series of matching scripts TEKSI schema < > ili2pg postgres schema:
+This includes
+* Translation Englisch – German (Classes / Attributes)
+* Conversion of value list to / from numeric values (Integer)
+* Restructuring of data from relational to object oriented modelling
+
+Based on the conception from TWW INTERLIS Import / Export
+![tww_interlis_import_export](https://github.com/user-attachments/assets/06601ba4-dbdd-44dd-9059-b145e041f0b7)
+
+the configuration and architecture should be extended so it can be used for all TEKSI modules and supported models
+
+![tit_interlis_import_export](https://github.com/user-attachments/assets/2c663623-16ba-4811-8df7-b0147851135f)
 
