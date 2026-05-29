@@ -53,10 +53,11 @@ Contains all configuration likes base directiory, ilivalidator version, model an
 # General
 * Make a first version of TIT that does exactly the same as the current TWW INTERLIS Import / Export: https://github.com/teksi/TIT/issues/3
 * New: Make a review of the existing skripts and discuss, if there are improvements that can be made, so implementation of additional models could be eased.
-* Make a second version that allows to import Schutzrohr and Fernwirkkabel data into TWW, TDH, qwat(TDW) module and any other further module to come
+* Make a second version that allows to import Schutzrohr and Fernwirkkabel data into TWW and also TDH, qwat(TDW) module and any other further module to come
   - Parameter and filter to select module to export from / import to
   - This influences also the schema prefix of the classes
   - etc.
+* Added: Make a third version that allows to import SIA405 Fernwärme into TDH
 
 # Import
 * New mapping for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided: https://github.com/teksi/wastewater/issues/1007 & https://github.com/teksi/district_heating/issues/131)
