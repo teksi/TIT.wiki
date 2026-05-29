@@ -58,11 +58,11 @@ Contains all configuration likes base directiory, ilivalidator version, model an
   - etc.
 
 # Import
-* New mapping for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided)
+* New mapping for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided: https://github.com/teksi/wastewater/issues/1007 & https://github.com/teksi/district_heating/issues/131)
 * Add option to choose into which module data for Fernwirkkabel and Schutzrohr will be imported 
 
 # Export
-* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided)
+* Matching for the following new models: SIA405_Fernwirkkabel, SIA405_Schutzrohr, SIA405_Fernwaerme (will be provided: https://github.com/teksi/wastewater/issues/1007 & https://github.com/teksi/district_heating/issues/131)
 
 # User friendlyness
 * Automatic detection of new model versions
